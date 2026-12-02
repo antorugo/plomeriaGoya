@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =====================================================================
+       SEO  ·  CAMBIAR todo lo que dice "CAMBIAR" cuando tengas el dominio real
+       ===================================================================== -->
+
+  <!-- CAMBIAR: título (ideal: 50-60 caracteres, con servicio + ciudad) -->
+  <title>Plomería en Goya, Corrientes | Rugolotto & flia</title>
+
+  <!-- CAMBIAR: descripción (ideal: 140-160 caracteres, es lo que se ve en Google) -->
+  <meta name="description" content="Plomeros profesionales en Goya, Corrientes. Reparaciones, instalaciones, destapaciones y urgencias con garantía escrita. Atención los 7 días.">
+
+  <!-- CAMBIAR: palabras clave relacionadas con tu servicio y ciudad -->
+  <meta name="keywords" content="plomería Goya, plomero Goya, destapaciones Goya, urgencias plomería Corrientes, instalaciones sanitarias Goya">
+
+  <meta name="author" content="Rugolotto & flia">
+  <meta name="robots" content="index, follow">
+
+  <!-- CAMBIAR: URL final de la página (la del dominio o la de GitHub Pages) -->
+  <link rel="canonical" href="https://TU-USUARIO.github.io/TU-REPOSITORIO/">
+
+  <!-- Geolocalización (SEO local) · CAMBIAR coordenadas si hace falta (Goya aprox.) -->
+  <meta name="geo.region" content="AR-W">
+  <meta name="geo.placename" content="Goya, Corrientes">
+  <meta name="geo.position" content="-29.1400;-59.2600">
+  <meta name="ICBM" content="-29.1400, -59.2600">
+
+  <!-- Open Graph: cómo se ve al compartir en WhatsApp / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Rugolotto & flia">
+  <meta property="og:title" content="Plomería en Goya | Rugolotto & flia">
+  <meta property="og:description" content="Reparaciones, instalaciones, destapaciones y urgencias con garantía escrita. Atención los 7 días.">
+  <!-- CAMBIAR: URL de la página y imagen de vista previa (ideal 1200x630) -->
+  <meta property="og:url" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/">
+  <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/images/og-imagen.jpg">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plomería en Goya | Rugolotto & flia">
+  <meta name="twitter:description" content="Reparaciones, instalaciones, destapaciones y urgencias con garantía escrita.">
+  <meta name="twitter:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/images/og-imagen.jpg">
+
+  <!-- Color de la barra del navegador en celulares -->
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- CAMBIAR: favicon (poné tu archivo en la carpeta images/) -->
+   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Datos estructurados para Google (negocio local de plomería)
+       CAMBIAR: teléfono, url, horarios y coordenadas -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "Rugolotto & flia",
+    "description": "Servicio de plomería para hogares y comercios en Goya, Corrientes. Reparaciones, instalaciones, destapaciones y urgencias con garantía escrita.",
+    "url": "https://TU-USUARIO.github.io/TU-REPOSITORIO/",
+    "image": "https://TU-USUARIO.github.io/TU-REPOSITORIO/images/og-imagen.jpg",
+    "telephone": "+54 9 3777 000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alvear 781",
+      "addressLocality": "Goya",
+      "addressRegion": "Corrientes",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -29.14,
+      "longitude": -59.26
+    },
+    "areaServed": "Goya, Corrientes",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
+
+  <!-- ===================================================================== -->
+
+  <!-- Tipografía: Poppins (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos: primero el general (toda la landing), después uno por sección.
+       Cuando agreguemos otra sección, solo sumás su <link> acá abajo. -->
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/inicio.css">
+   <link rel="stylesheet" href="css/servicios.css"> 
+   <link rel="stylesheet" href="css/nosotros.css"> 
+   <link rel="stylesheet" href="css/contacto.css"> 
+</head>
+
+<body>
+
+  <!-- =====================================================================
+       PANEL DE NAVEGACIÓN (fijo: no desaparece al hacer scroll)
+       ===================================================================== -->
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor cabecera__interior">
+
+      <!-- Logo · CAMBIAR el nombre del negocio si hace falta -->
+      <a href="#inicio" class="logo" aria-label="Rugolotto & flia - Ir al inicio">
+        <!-- Ícono de llave inglesa (estilo Lucide, licencia libre). Para usar el logo real: reemplazar este <svg> por <img src="images/logo.png" alt="Rugolotto & flia"> -->
+        <svg class="logo__icono" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+        <span class="logo__texto">Rugolotto &amp; flia</span>
+      </a>
+
+      <!-- Botón hamburguesa (solo se ve en celulares) -->
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Menú · cada href apunta al id de la sección (ya preparados para las próximas) -->
+      <nav class="menu" id="menu" aria-label="Navegación principal">
+        <ul class="menu__lista">
+          <li><a href="#inicio" class="menu__enlace menu__enlace--activo">Inicio</a></li>
+          <li><a href="#servicios" class="menu__enlace">Servicios</a></li>
+          <li><a href="#nosotros" class="menu__enlace">Nosotros</a></li>
+          <li><a href="#contacto" class="menu__enlace">Contacto</a></li>
+        </ul>
+
+        <!-- Ubicación · CAMBIAR dirección y el link de Google Maps -->
+        <a class="ubicacion" href="https://www.google.com/maps/search/?api=1&query=Alvear+781+Goya+Corrientes" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>Corrientes, Goya, Alvear 781</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         SECCIÓN: INICIO   (estilos en css/inicio.css)
+         ===================================================================== -->
+    <section class="inicio" id="inicio" aria-labelledby="inicio-titulo">
+      <div class="contenedor inicio__rejilla">
+
+        <div class="inicio__contenido">
+
+          <!-- Insignia superior · CAMBIAR texto -->
+          <span class="inicio__insignia">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+            Garantía • Atención los 7 días
+          </span>
+
+          <!-- Título principal (H1: uno solo por página, importante para SEO) · CAMBIAR texto -->
+          <h1 class="inicio__titulo" id="inicio-titulo">Soluciones Rápidas de Plomería para tu Hogar o Comercio</h1>
+
+          <!-- Descripción · CAMBIAR texto -->
+          <p class="inicio__texto">
+            Reparaciones, instalaciones, destapaciones y urgencias en Goya y alrededores.
+            Trabajo 100% garantizado con atención los 7 días de la semana por plomeros profesionales.
+          </p>
+
+          <!-- Etiquetas de confianza · CAMBIAR textos -->
+          <ul class="inicio__etiquetas">
+            <li class="inicio__etiqueta">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              Trabajo con Garantía
+            </li>
+            <li class="inicio__etiqueta">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              Atención los 7 Días
+            </li>
+          </ul>
+
+          <!-- Botones
+               CAMBIAR en "Solicitar servicio": el número de WhatsApp (formato 549 + código de área + número, sin espacios ni +)
+               y el mensaje que se escribe solo (después de text=, con %20 en lugar de espacios) -->
+          <div class="inicio__acciones">
+            <a class="boton boton--primario" href="#contacto" >Solicitar servicio</a>
+            <a class="boton boton--contorno" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+
+        <!-- Imagen principal
+             CAMBIAR: guardá tu foto en images/plomero-hero.jpg (o cambiá el nombre en src).
+             CAMBIAR el texto "alt" para describir tu foto (importante para SEO y accesibilidad) -->
+        <figure class="inicio__media">
+          <img
+            src="images/plomero-hero.jpg"
+            alt="Plomero profesional de Rugolotto & flia reparando una cañería debajo de la pileta de una cocina"
+            width="800" height="600"
+            fetchpriority="high"
+            onerror="this.style.display='none'">
+          <figcaption class="inicio__sello">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+            Trabajo Garantizado
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+<!-- =====================================================================
+         SECCIÓN: SERVICIOS   (estilos en css/servicios.css)
+         Pegala en el index.html dentro de <main>, debajo de la sección Inicio.
+         ===================================================================== -->
+    <section class="servicios" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="contenedor">
+
+        <!-- Título de la sección · CAMBIAR texto -->
+        <h2 class="servicios__titulo revelar" id="servicios-titulo">Nuestros servicios</h2>
+
+        <!-- REJILLA: 4 tarjetas por fila en PC, 2 en tablet, 1 en celular.
+             PARA AGREGAR UN SERVICIO NUEVO: copiá una <article> completa (de <article> a </article>),
+             pegala debajo de la última y cambiá ícono, título, texto y mensaje de WhatsApp.
+             Automáticamente pasa a una fila nueva cuando ya hay 4. -->
+        <div class="servicios__rejilla">
+
+          <!-- ============ SERVICIO 1 ============ -->
+          <article class="servicios__tarjeta revelar">
+            <!-- ÍCONO: es un SVG (estilo Lucide, licencia libre). Para usar una imagen propia reemplazá el <svg> por:
+                 <img src="images/icono-plomeria.png" alt="" width="32" height="32"> -->
+            <div class="servicios__icono">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <!-- CAMBIAR: título y descripción del servicio -->
+            <h3 class="servicios__nombre">Plomería General</h3>
+            <p class="servicios__texto">Reparaciones, fugas, instalaciones sanitarias y grifería. Soluciones rápidas para el hogar.</p>
+            <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Plomería General">Solicitar servicio</a>
+          </article>
+
+          <!-- ============ SERVICIO 2 ============ -->
+          <article class="servicios__tarjeta revelar">
+            <div class="servicios__icono">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m4 4 2.5 2.5"/><path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"/><path d="M15 5 5 15"/>
+                <path d="M14 17v.01"/><path d="M10 16v.01"/><path d="M13 13v.01"/><path d="M16 10v.01"/><path d="M11 20v.01"/><path d="M17 14v.01"/><path d="M20 10v.01"/><path d="M20 13v.01"/>
+              </svg>
+            </div>
+            <h3 class="servicios__nombre">Termotanques y Calefones</h3>
+            <p class="servicios__texto">Instalación, mantenimiento y reparación de equipos de agua caliente a gas y eléctricos.</p>
+            <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Termotanques y Calefones">Solicitar servicio</a>
+          </article>
+
+          <!-- ============ SERVICIO 3 ============ -->
+          <article class="servicios__tarjeta revelar">
+            <div class="servicios__icono">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+                <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+                <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+              </svg>
+            </div>
+            <h3 class="servicios__nombre">Destapaciones</h3>
+            <p class="servicios__texto">Limpieza y desbloqueo de cañerías, desagües y cloacas con equipos especializados.</p>
+            <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Destapaciones">Solicitar servicio</a>
+          </article>
+
+          <!-- ============ SERVICIO 4 ============ -->
+          <article class="servicios__tarjeta revelar">
+            <div class="servicios__icono">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 18v-6a5 5 0 1 1 10 0v6"/>
+                <path d="M5 21a1 1 0 0 1-1-1v-1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1z"/>
+                <path d="M21 12h1"/><path d="M18.5 4.5 18 5"/><path d="M2 12h1"/><path d="M12 2v1"/><path d="m4.929 4.929.707.707"/><path d="M12 12v6"/>
+              </svg>
+            </div>
+            <h3 class="servicios__nombre">Servicio de Urgencias 24h</h3>
+            <p class="servicios__texto">Atención inmediata las 24 horas para roturas imprevistas y problemas críticos de plomería.</p>
+            <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Servicio de Urgencias 24h">Solicitar servicio</a>
+          </article>
+
+          <!-- ============ NUEVO SERVICIO: pegá acá una copia de cualquier <article> de arriba ============ -->
+
+        </div>
+      </div>
+    </section>
+    <!-- =====================================================================
+         SECCIÓN: SOBRE NOSOTROS   (estilos en css/nosotros.css)
+         Pegala en el index.html dentro de <main>, debajo de la sección Servicios.
+         ===================================================================== -->
+    <section class="nosotros" id="nosotros" aria-labelledby="nosotros-titulo">
+      <div class="contenedor nosotros__rejilla">
+
+        <!-- ================= FOTOS =================
+             Las dos fotos se superponen (la chica abajo a la izquierda).
+             1) Guardá tus fotos en la carpeta images/
+             2) Cambiá el nombre en src="..." por el de tu archivo
+             3) Cambiá el texto alt para describir la foto (sirve para SEO y accesibilidad)
+             Mientras no estén las fotos, se ven recuadros celestes. -->
+        <div class="nosotros__fotos revelar revelar--izquierda">
+
+          <!-- FOTO PRINCIPAL (grande, arriba a la derecha) · CAMBIAR src y alt -->
+          <figure class="nosotros__foto nosotros__foto--principal">
+            <img src="images/nosotros-principal.jpg"
+                 alt="Plomero de Rugolotto & flia sosteniendo una canilla y mangueras"
+                 width="600" height="640" loading="lazy"
+                 onerror="this.style.display='none'">
+          </figure>
+
+          <!-- FOTO SECUNDARIA (chica, abajo a la izquierda) · CAMBIAR src y alt -->
+          <figure class="nosotros__foto nosotros__foto--secundaria">
+            <img src="images/nosotros-secundaria.jpg"
+                 alt="Plomero sonriendo mientras repara la cañería de una pileta"
+                 width="400" height="400" loading="lazy"
+                 onerror="this.style.display='none'">
+          </figure>
+        </div>
+
+        <!-- ================= TEXTO ================= -->
+        <div class="nosotros__contenido revelar revelar--derecha">
+
+          <!-- CAMBIAR textos -->
+          <h2 class="nosotros__etiqueta" id="nosotros-titulo">Sobre Nosotros</h2>
+          <h3 class="nosotros__titulo">Más de 10 años brindando soluciones en plomería en Goya</h3>
+          <p class="nosotros__texto">
+            Somos un equipo con más de una década resolviendo problemas de plomería en Goya y la región.
+            Trabajamos con honestidad, rapidez y dejamos el lugar limpio al terminar.
+            Cada trabajo, grande o chico, lo hacemos con el mismo compromiso.
+          </p>
+
+          <!-- Etiquetas con tilde · CAMBIAR textos (para agregar otra, copiá un <li>) -->
+          <ul class="nosotros__etiquetas">
+            <li class="nosotros__etiqueta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Garantía en materiales
+            </li>
+            <li class="nosotros__etiqueta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Urgencias 7 días
+            </li>
+            <li class="nosotros__etiqueta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Presupuesto sin cargo
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+   <!-- ====SECCIÓN: CONTACTO   ===== -->
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor contacto__rejilla">
+
+        <!-- ================= COLUMNA IZQUIERDA: título + formulario ================= -->
+        <div class="contacto__columna revelar revelar--izquierda">
+
+          <!-- CAMBIAR textos -->
+          <h2 class="contacto__titulo" id="contacto-titulo">Contáctanos</h2>
+          <p class="contacto__subtitulo">Contanos qué necesitás y te atenderemos por WhatsApp lo antes posible.</p>
+
+          <!-- FORMULARIO
+               No se envía a un servidor: al tocar el botón se abre WhatsApp con el mensaje armado.
+               EL NÚMERO DE WHATSAPP SE CAMBIA EN js/main.js (buscá "NUMERO_WHATSAPP"). -->
+          <form class="contacto__formulario" id="formContacto" novalidate>
+
+            <!-- Nombre -->
+            <div class="contacto__campo">
+              <label class="contacto__oculto" for="cNombre">Tu nombre</label>
+              <span class="contacto__icono" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <input class="contacto__entrada" type="text" id="cNombre" name="nombre" placeholder="Tu nombre" autocomplete="name" maxlength="60" required>
+              <p class="contacto__error" id="errorNombre" role="alert"></p>
+            </div>
+
+            <!-- Servicio
+                 CAMBIAR / AGREGAR: cada <option> es un servicio. Si agregás un servicio nuevo en la sección
+                 Servicios, copiá una línea <option> y poné el mismo nombre. -->
+            <div class="contacto__campo">
+              <label class="contacto__oculto" for="cServicio">Servicio que necesitas</label>
+              <span class="contacto__icono" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <select class="contacto__entrada contacto__entrada--select" id="cServicio" name="servicio" required>
+                <option value="" disabled selected hidden>Servicio que necesitas</option>
+                <option value="Plomería General">Plomería General</option>
+                <option value="Termotanques y Calefones">Termotanques y Calefones</option>
+                <option value="Destapaciones">Destapaciones</option>
+                <option value="Servicio de Urgencias 24h">Servicio de Urgencias 24h</option>
+                <option value="Otro servicio">Otro servicio</option>
+              </select>
+              <p class="contacto__error" id="errorServicio" role="alert"></p>
+            </div>
+
+            <!-- Mensaje (opcional) -->
+            <div class="contacto__campo contacto__campo--area">
+              <label class="contacto__oculto" for="cMensaje">Contanos sobre tu caso</label>
+              <span class="contacto__icono" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+              </span>
+              <textarea class="contacto__entrada contacto__entrada--area" id="cMensaje" name="mensaje" rows="3" maxlength="400" placeholder="Contanos sobre tu caso (opcional)"></textarea>
+            </div>
+
+            <!-- Botón de envío -->
+            <button class="contacto__enviar" type="submit" id="botonEnviar">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+              <span class="contacto__enviar-texto">Enviar por WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- ================= COLUMNA DERECHA: mapa ================= -->
+        <div class="contacto__mapa revelar revelar--derecha">
+          <iframe
+            class="contacto__iframe"
+            title="Mapa con la ubicación de Rugolotto & flia en Alvear 781, Goya, Corrientes"
+            src="https://www.google.com/maps?q=Alvear+781,+Goya,+Corrientes,+Argentina&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+
+          <!-- Tarjeta sobre el mapa · CAMBIAR dirección y el link (mismo texto que el mapa, con + en lugar de espacios) -->
+          <a class="contacto__como-llegar"
+             href="https://www.google.com/maps/dir/?api=1&destination=Alvear+781,+Goya,+Corrientes,+Argentina"
+             target="_blank" rel="noopener">
+            <span class="contacto__pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="contacto__como-llegar-texto">
+              <strong>Alvear 781, Goya</strong>
+              <small>Cómo llegar →</small>
+            </span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+<!-- ====FOOTER  == -->
+  <footer class="pie" id="pie">
+    <div class="contenedor">
+
+      <div class="pie__superior">
+
+        <!-- Nombre del negocio · CAMBIAR texto -->
+        <div class="pie__marca revelar">
+          <a href="#inicio" class="pie__logo" aria-label="Rugolotto & Flia - Volver al inicio">Rugolotto &amp; Flia<span>.</span></a>
+        </div>
+
+        <!-- Horarios · CAMBIAR días y horas -->
+        <div class="pie__horarios revelar">
+          <h2 class="pie__subtitulo">Horario de atención</h2>
+          <div class="pie__horarios-lista">
+            <div class="pie__horario">
+              <strong>Lunes a Viernes:</strong>
+              <span>08:00 - 20:00</span>
+            </div>
+            <div class="pie__horario">
+              <strong>Sábados y Domingos:</strong>
+              <span>08:00 - 11:30</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ul class="pie__contactos">
+        <li class="revelar">
+          <a class="pie__contacto" href="https://www.google.com/maps/search/?api=1&query=Alvear+781+Goya+Corrientes" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Corrientes, Goya, Alvear 781</span>
+          </a>
+        </li>
+        <li class="revelar">
+          <a class="pie__contacto" href="tel:+543777547754">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>3777-547754</span>
+          </a>
+        </li>
+        <li class="revelar">
+          <a class="pie__contacto" href="tel:+54377420995">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>420995</span>
+          </a>
+        </li>
+        <li class="revelar">
+          <a class="pie__contacto" href="mailto:info@gmail.com">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>info@gmail.com</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Copyright · el año se actualiza solo (lo hace main.js). CAMBIAR el nombre si querés -->
+      <p class="pie__copy">© <span id="anioActual">2026</span> Plomería · Rugolotto &amp; flia</p>
+    </div>
+  </footer>
+  <!-- ==BOTÓN FLOTANTE DE WHATSAPP === -->
+  <a class="whatsapp-flotante" href="https://wa.me/543777547754?text=Hola%20Rugolotto%20%26%20flia%2C%20necesito%20ayuda%20con%20plomer%C3%ADa" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+      <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+    </svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

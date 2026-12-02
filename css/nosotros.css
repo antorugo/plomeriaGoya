@@ -1,0 +1,197 @@
+/* =========================================================================
+   NOSOTROS.CSS  ·  Estilos SOLO de la sección Sobre Nosotros
+   Colores, botones y tipografía (Poppins) vienen de general.css
+   ========================================================================= */
+
+.nosotros {
+  position: relative;
+  overflow: hidden; /* evita scroll horizontal por las animaciones laterales */
+  padding: 5rem 0;
+  background: var(--blanco);
+}
+
+.nosotros__rejilla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+/* =========================================================================
+   FOTOS (dos fotos superpuestas)
+   ========================================================================= */
+.nosotros__fotos {
+  position: relative;
+  padding-bottom: 14%; /* espacio para que la foto chica sobresalga abajo */
+}
+
+.nosotros__foto {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dbe7fb, #f1f6fe); /* se ve mientras no cargues tu foto */
+  box-shadow: 0 16px 38px rgba(15, 31, 61, 0.18);
+}
+.nosotros__foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.nosotros__foto:hover img { transform: scale(1.08); }
+
+/* foto grande */
+.nosotros__foto--principal {
+  width: 72%;
+  margin-left: auto;
+  aspect-ratio: 1 / 1.05;
+  border-radius: 14px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.nosotros__foto--principal:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(15, 31, 61, 0.24);
+}
+
+/* foto chica superpuesta */
+.nosotros__foto--secundaria {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  aspect-ratio: 1 / 0.95;
+  border: 6px solid var(--blanco);
+  border-radius: 14px;
+  animation: nosotrosFlotar 5s ease-in-out infinite; /* flota suavemente */
+  transition: box-shadow 0.5s ease;
+}
+.nosotros__foto--secundaria:hover { box-shadow: 0 24px 50px rgba(37, 99, 235, 0.3); }
+
+@keyframes nosotrosFlotar {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+/* =========================================================================
+   TEXTO (alineado a la izquierda)
+   ========================================================================= */
+.nosotros__contenido { text-align: left; }
+
+.nosotros__etiqueta {
+  display: inline-block;
+  position: relative;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--azul);
+  margin-bottom: 0.9rem;
+}
+/* línea azul que se dibuja debajo de "Sobre Nosotros" */
+.nosotros__etiqueta::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: var(--azul);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s ease 0.6s;
+}
+.nosotros__contenido.revelar--visible .nosotros__etiqueta::after { transform: scaleX(1); }
+
+.nosotros__titulo {
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--marino);
+  margin-bottom: 1.1rem;
+}
+
+.nosotros__texto {
+  max-width: 540px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--texto);
+  margin-bottom: 1.75rem;
+}
+
+/* ---------- Etiquetas con tilde (en azul) ---------- */
+.nosotros__etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.nosotros__etiqueta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 1rem;
+  background: var(--azul-suave);
+  border: 1px solid #bcd2f7;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--azul);
+  cursor: default;
+  transition: transform var(--transicion), background var(--transicion), color var(--transicion), box-shadow var(--transicion);
+}
+.nosotros__etiqueta-item svg { transition: transform var(--transicion); }
+.nosotros__etiqueta-item:hover {
+  transform: translateY(-4px);
+  background: var(--azul);
+  border-color: var(--azul);
+  color: var(--blanco);
+  box-shadow: var(--sombra-azul);
+}
+.nosotros__etiqueta-item:hover svg { transform: scale(1.25) rotate(-8deg); }
+
+/* =========================================================================
+   ANIMACIONES AL HACER SCROLL (las activa main.js con la clase .revelar--visible)
+   Sin JS, todo se ve normal.
+   ========================================================================= */
+.js-activo .nosotros .revelar:not(.revelar--visible) { opacity: 0; }
+
+.nosotros .revelar--izquierda.revelar--visible { animation: nosotrosDesdeIzquierda 0.9s ease backwards; }
+.nosotros .revelar--derecha.revelar--visible   { animation: nosotrosDesdeDerecha 0.9s ease 0.2s backwards; }
+
+@keyframes nosotrosDesdeIzquierda {
+  from { opacity: 0; transform: translateX(-60px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes nosotrosDesdeDerecha {
+  from { opacity: 0; transform: translateX(60px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* las etiquetas aparecen una tras otra */
+.js-activo .nosotros__etiqueta-item { opacity: 0; transform: translateY(14px) scale(0.9); }
+.nosotros__contenido.revelar--visible .nosotros__etiqueta-item {
+  animation: nosotrosPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+.nosotros__contenido.revelar--visible .nosotros__etiqueta-item:nth-child(1) { animation-delay: 0.8s; }
+.nosotros__contenido.revelar--visible .nosotros__etiqueta-item:nth-child(2) { animation-delay: 1s; }
+.nosotros__contenido.revelar--visible .nosotros__etiqueta-item:nth-child(3) { animation-delay: 1.2s; }
+.nosotros__contenido.revelar--visible .nosotros__etiqueta-item:nth-child(n + 4) { animation-delay: 1.4s; }
+
+@keyframes nosotrosPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.9); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* =========================================================================
+   RESPONSIVE
+   ========================================================================= */
+/* Tablet */
+@media (max-width: 960px) {
+  .nosotros { padding: 4rem 0; }
+  .nosotros__rejilla { grid-template-columns: 1fr; gap: 3rem; }
+  .nosotros__fotos { max-width: 520px; width: 100%; margin: 0 auto; }
+  .nosotros__texto { max-width: 100%; }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+  .nosotros { padding: 3.25rem 0; }
+  .nosotros__foto--secundaria { border-width: 4px; }
+  .nosotros__etiqueta-item { font-size: 0.78rem; padding: 0.45rem 0.85rem; }
+}
