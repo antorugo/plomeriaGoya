@@ -279,6 +279,19 @@
             <p class="servicios__texto">Atención inmediata las 24 horas para roturas imprevistas y problemas críticos de plomería.</p>
             <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Servicio de Urgencias 24h">Solicitar servicio</a>
           </article>
+                    <!-- ============ SERVICIO 5: GASISTA ============ -->
+          <article class="servicios__tarjeta revelar">
+            <div class="servicios__icono">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+              </svg>
+            </div>
+            <!-- CAMBIAR: título y descripción -->
+            <h3 class="servicios__nombre">Gasista</h3>
+            <p class="servicios__texto">Instalación, revisión y reparación de artefactos y redes de gas, con trabajo seguro y garantizado.</p>
+            <!-- data-servicio debe ser IGUAL a la opción del desplegable del formulario -->
+            <a class="boton boton--primario servicios__boton" href="#contacto" data-servicio="Gasista">Solicitar servicio</a>
+          </article>
 
           <!-- ============ NUEVO SERVICIO: pegá acá una copia de cualquier <article> de arriba ============ -->
 
@@ -322,11 +335,11 @@
 
           <!-- CAMBIAR textos -->
           <h2 class="nosotros__etiqueta" id="nosotros-titulo">Sobre Nosotros</h2>
-          <h3 class="nosotros__titulo">Más de 10 años brindando soluciones en plomería en Goya</h3>
+          <h3 class="nosotros__titulo">Desde 1940, tres generaciones brindando soluciones en plomería en Goya</h3>
           <p class="nosotros__texto">
-            Somos un equipo con más de una década resolviendo problemas de plomería en Goya y la región.
-            Trabajamos con honestidad, rapidez y dejamos el lugar limpio al terminar.
-            Cada trabajo, grande o chico, lo hacemos con el mismo compromiso.
+            Somos una empresa familiar que nació en 1940 y hoy sigue en manos de la tercera generación.
+            Más de 50 años de experiencia nos respaldan: trabajamos con honestidad, rapidez y dejamos
+            el lugar limpio al terminar. Cada trabajo, grande o chico, lo hacemos con el mismo compromiso.
           </p>
 
           <!-- Etiquetas con tilde · CAMBIAR textos (para agregar otra, copiá un <li>) -->
@@ -388,6 +401,7 @@
                 <option value="Termotanques y Calefones">Termotanques y Calefones</option>
                 <option value="Destapaciones">Destapaciones</option>
                 <option value="Servicio de Urgencias 24h">Servicio de Urgencias 24h</option>
+                <option value="Gasista">Gasista</option>
                 <option value="Otro servicio">Otro servicio</option>
               </select>
               <p class="contacto__error" id="errorServicio" role="alert"></p>
